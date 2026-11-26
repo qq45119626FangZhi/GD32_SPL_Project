@@ -84,14 +84,6 @@ STM32_SPL_Project/
 | `RESET` | 恢复编译期默认值（仅 RAM，需 `SAVE` 保存） |
 | `VER` | 查看固件版本信息 |
 
-示例：
-
-```text
-HELP
-GET
-SET P1W 10
-SAVE
-```
 
 参数 key 与默认值：
 
