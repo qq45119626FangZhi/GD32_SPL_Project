@@ -100,3 +100,11 @@ STM32_SPL_Project/
 | `WH` | 水浸区上限，单位 mV | 3000 |
 | `ALARM` | 阶段二故障是否联动报警，0/1 | 0 |
 | `BEEP` | 蜂鸣器总开关，0/1 | 1 |
+
+<img width="1183" height="842" alt="原理图" src="https://github.com/user-attachments/assets/cd37b710-ae5f-4f6c-a904-cad01b2ba2c2" />
+<img width="444" height="625" alt="PCB-布线图-正" src="https://github.com/user-attachments/assets/be1e5b78-5d94-4f24-8573-d611aeff1623" />
+<img width="449" height="633" alt="PCB-布线图-反" src="https://github.com/user-attachments/assets/a6b6e7a8-1af8-43eb-a3cc-cc880991d9a6" />
+<img width="540" height="761" alt="PCB-3D预览-正" src="https://github.com/user-attachments/assets/7d7f3338-697e-4ec1-83eb-27790b875770" />
+<img width="528" height="734" alt="PCB-3D预览-反" src="https://github.com/user-attachments/assets/8363ae39-1e05-4736-8518-a712f47ad463" />
+
+
